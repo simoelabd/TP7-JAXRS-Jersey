@@ -16,7 +16,7 @@ public class CompteRestJaxRSAPI {
 
     @Autowired
     private CompteRepository compteRepository;
-
+    // Récupérer tous les comptes
     // READ: Récupérer tous les comptes (JSON et XML)
     @Path("/comptes")
     @GET
